@@ -1,0 +1,25 @@
+# ===========================================
+# BicoApp - Root .gitignore
+# ===========================================
+
+# Secrets & Config
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI Workspace & Planning
+.agent/
+.gemini/
+GEMINI.md
+PLAN-*.md
