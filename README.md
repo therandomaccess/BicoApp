@@ -32,65 +32,8 @@ BicoApp, çay hasat sezonunda üreticilerin işçi bulma ve işçilerin iş bulm
 | **Auth** | JWT (HS256) + BCrypt |
 | **API** | RESTful, JSON (snake_case) |
 
----
 
-## 🚀 Hızlı Başlangıç
 
-### Gereksinimler
-
-- Java 21+
-- Node.js 18+
-- Docker & Docker Compose
-
-### 1. Projeyi Klonlayın
-
-```bash
-git clone https://github.com/YOUR_USERNAME/BicoApp.git
-cd BicoApp
-```
-
-### 2. Environment Dosyasını Oluşturun
-
-```bash
-cp .env.example .env
-```
-
-`.env` dosyasını düzenleyin:
-
-```env
-DB_URL=jdbc:postgresql://localhost:5432/bicoapp
-DB_USERNAME=bicoapp
-DB_PASSWORD=bicoapp_dev
-JWT_SECRET=<openssl rand -base64 64 ile üretin>
-VITE_API_URL=http://localhost:8080/api
-```
-
-### 3. Veritabanını Başlatın
-
-```bash
-docker compose up -d
-```
-
-### 4. Backend'i Başlatın
-
-```bash
-cd backend
-./mvnw spring-boot:run
-```
-
-Backend `http://localhost:8080` üzerinde çalışacaktır.
-
-### 5. Frontend'i Başlatın
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Frontend `http://localhost:5173` üzerinde çalışacaktır.
-
----
 
 ## 📁 Proje Yapısı
 
@@ -157,29 +100,3 @@ BicoApp/
 | **ADMIN** | Sistem yöneticisi | Tüm yetkiler + admin paneli |
 
 ---
-
-## 🔒 Güvenlik
-
-- Şifreler **BCrypt** ile hash'lenir
-- JWT token ile **stateless** oturum yönetimi
-- CORS sadece `localhost` için yapılandırılmış
-- Hassas bilgiler `.env` dosyasında (gitignore'da)
-- SQL Injection koruması (Spring Data JPA)
-- XSS koruması (React DOM escaping)
-- Role-based access control (RBAC)
-
----
-
-## � Lisans
-
-Bu proje eğitim amaçlıdır.
-
----
-
-## 🤝 Katkıda Bulunma
-
-1. Fork yapın
-2. Feature branch oluşturun (`git checkout -b feature/yeni-ozellik`)
-3. Commit yapın (`git commit -m 'Yeni özellik eklendi'`)
-4. Push edin (`git push origin feature/yeni-ozellik`)
-5. Pull Request açın
